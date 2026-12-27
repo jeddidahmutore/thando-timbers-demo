@@ -1,5 +1,8 @@
-# Thando Timbers – clickable demo
+# Thando Timbers website
 
-One self-contained page showing how the new Thando Timbers website and back-office business system could look.
+Standalone marketing website for Thando Timbers (creosote pressure-treated poles,
+Mutare, Zimbabwe), deployed on GitHub Pages. This is the website only: it carries
+no back office, no login and no database, so it runs entirely on its own. The
+business system can be joined to it later.
 
-All customers, sales and figures in it are sample data. Nothing here connects to a real system or database.
+**Live:** https://jeddidahmutore.github.io/thando-timbers-demo/
